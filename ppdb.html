@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPDB - SD Negeri Rambipuji 04</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">SDN Rambipuji 04</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="guru.html">Guru</a></li>
+        <li><a href="akademik.html">Akademik</a></li>
+        <li><a href="kesiswaan.html">Kesiswaan</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="ppdb.html" class="active">PPDB</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Pendaftaran Peserta Didik Baru (PPDB)</h1>
+      <p>Silakan lengkapi formulir berikut untuk mendaftarkan putra/putri Anda ke SD Negeri Rambipuji 04.</p>
+
+      <form class="form-ppdb">
+        <label for="nama">Nama Lengkap:</label>
+        <input type="text" id="nama" name="nama" required />
+
+        <label for="tempat">Tempat Lahir:</label>
+        <input type="text" id="tempat" name="tempat" required />
+
+        <label for="tanggal">Tanggal Lahir:</label>
+        <input type="date" id="tanggal" name="tanggal" required />
+
+        <label for="alamat">Alamat:</label>
+        <textarea id="alamat" name="alamat" rows="3" required></textarea>
+
+        <label for="asal">Asal TK/RA:</label>
+        <input type="text" id="asal" name="asal" required />
+
+        <label for="wali">Nama Orang Tua/Wali:</label>
+        <input type="text" id="wali" name="wali" required />
+
+        <button type="submit">Kirim Pendaftaran</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; SD Negeri Rambipuji 04.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
